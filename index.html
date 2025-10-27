@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Microsoft Clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+    <!-- start of header -->
+    <header class="header">
+        <nav>
+            <div class="navbar">
+                <svg class="menu-button" xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                    <path
+                        d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z" />
+                </svg>
+                <!-- <hr> -->
+                <div class="nav-logo">
+                    <img src="logo.png" alt="">
+                </div>
+                <div class="nav-line">
+
+                </div>
+                <div class="nav-ms365 border">
+                    <span style="overflow-x: visible;"><a>Microsoft 365 Copilot</a></span>
+                </div>
+                <div class="nav-options">
+                    <ul>
+                        <li class="border"><a>Products</a><svg class="icon" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 500"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                                <path
+                                    d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.8 469.9 220.8 457.4 233.3L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.3 233.4C124.8 245.9 124.8 266.2 137.3 278.7L297.3 438.7z" />
+                            </svg></li>
+                        <li class="border"><a>Resources</a><svg class="icon" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 500"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                                <path
+                                    d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.8 469.9 220.8 457.4 233.3L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.3 233.4C124.8 245.9 124.8 266.2 137.3 278.7L297.3 438.7z" />
+                            </svg></li>
+                        <li class="invisible-list border"><a href="https://create.microsoft.com/">Templates</a><svg
+                                class="icon" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 500"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                                <path
+                                    d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.8 469.9 220.8 457.4 233.3L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.3 233.4C124.8 245.9 124.8 266.2 137.3 278.7L297.3 438.7z" />
+                            </svg></li>
+                        <li class="invisible-list border"><a
+                                href="https://m365.cloud.microsoft/copilot-prompts">Prompts</a><svg class="icon"
+                                xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 500"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                                <path
+                                    d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.8 469.9 220.8 457.4 233.3L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.3 233.4C124.8 245.9 124.8 266.2 137.3 278.7L297.3 438.7z" />
+                            </svg></li>
+                        <li class="invisible-list border"><a>Support</a><svg class="icon"
+                                xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 500"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                                <path
+                                    d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.8 469.9 220.8 457.4 233.3L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.3 233.4C124.8 245.9 124.8 266.2 137.3 278.7L297.3 438.7z" />
+                            </svg></li>
+                        <li class="more-list border"><a href="https://create.microsoft.com/">More</a><svg class="icon"
+                                xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 500"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                                <path
+                                    d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.8 469.9 220.8 457.4 233.3L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.3 233.4C124.8 245.9 124.8 266.2 137.3 278.7L297.3 438.7z" />
+                            </svg></li>
+                    </ul>
+                </div>
+                <div class="nav-buy">
+                    <button class="nav-btn"><a class="border"
+                            href="https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products?=&activetab=tab:primaryr1&ocid=cmm9yg100tt">Buy
+                            Microsoft 365</a></button>
+                </div>
+                <div class="nav-allms">
+                    <p class="border">All Microsoft</p><svg class="icon" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 540 500"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path
+                            d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.8 469.9 220.8 457.4 233.3L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.3 233.4C124.8 245.9 124.8 266.2 137.3 278.7L297.3 438.7z" />
+                    </svg>
+
+                </div>
+                <div class="nav-user">
+                    <img src="add_person.png" alt="">
+                </div>
+            </div>
+            <hr class="nav-hr">
+            <div class="sub-header">
+                <p><a href="">Microsoft 365 Copilot</a><svg class="icon" xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 640 500"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path
+                            d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.8 469.9 220.8 457.4 233.3L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.3 233.4C124.8 245.9 124.8 266.2 137.3 278.7L297.3 438.7z" />
+                    </svg></p>
+            </div>
+        </nav>
+    </header>
+
+    <header class="header-two">
+        <svg class="header2-icon" xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 640 640"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+            <path
+                d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z" />
+        </svg>
+        <div class="header-logo-container">
+            <img class="header-logo" src="logo.png" alt="">
+        </div>
+        <div class="person-logo-container">
+            <img class="person-logo" src="add_person.png" alt="">
+        </div>
+    </header>
+    <hr class="header2-hr">
+    <div class="sub-header-two">
+        <p><a href="#">Microsoft 365 Copilot</a><svg class="icon" xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 640 500"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                <path
+                    d="M297.4 438.6C309.9 451.1 330.2 451.1 342.7 438.6L502.7 278.6C515.2 266.1 515.2 245.8 502.7 233.3C490.2 220.8 469.9 220.8 457.4 233.3L320 370.7L182.6 233.4C170.1 220.9 149.8 220.9 137.3 233.4C124.8 245.9 124.8 266.2 137.3 278.7L297.3 438.7z" />
+            </svg></p>
+    </div>
+
+    <!-- End of header -->
+
+
+    <!-- Microsoft intro start -->
+    <section class="section-intro">
+        <div class="ms-intro">
+            <img src="ms_logo3-removebg-preview.png" alt="">
+        </div>
+        <div class="intro-h1">
+            <h1 class="style-title">Welcome to the Microsoft 365 Copilot app</h1>
+        </div>
+        <div class="section-para">
+            <p>The Microsoft 365 Copilot app (formerly Office) lets you create, share, and collaborate all in one place
+                with your favorite apps now including Copilot.*</p>
+        </div>
+        <div class="section-2buttons-container">
+            <div class="section-2buttons">
+                <a class="section-btnleft btn"
+                    href="https://www.office.com/login?es=UnauthClick&ru=%2f%3ffromcode%3dcmmiadtp424%26origindomain%3dOffice"
+                    role="button">Sign in</a><a class="section-btnright btn"
+                    href="https://www.microsoft.com/microsoft-365/buy/compare-all-microsoft-365-products?tab=1&OCID=cmmruikv4ct"
+                    role="button">Get Microsoft 365</a>
+            </div>
+        </div>
+        <div class="section-free-version">
+            <a class="section-para-anger"
+                href="https://signup.live.com/signup?mkt=en-US&uiflavor=web&lw=1&fl=easi2&client_id=4345a7b9-9a63-4910-a426-35363201d503&wreply=https%3A%2F%2Fwww.office.com%2F%3Fauth%3D1%26from%3DOdotComFreeSignup">Sign
+                up for the free version of Microsoft 365 </a>
+        </div>
+    </section>
+
+    <!-- Microsoft intro End -->
+
+    <!-- Microsoft Copilot start -->
+    <section class="section-copilot-start">
+        <div class="section-copilot">
+            <img src="copilot_img.webp" alt="">
+        </div>
+    </section>
+    <!-- Microsoft Copilot end -->
+
+    <!-- Microsoft tabs start -->
+
+    <section class="section-tabs-start">
+        <div class="section-tabs">
+            <div class="ms365-tabs" role="tablist">
+
+                <div class="left-tab" role="tab"><button class="tab-button"><a href="#"><svg class="tab-icon"
+                                xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+                                <path
+                                    d="M6 8a3 3 0 013-3h16a3 3 0 013 3v10a3 3 0 01-3 3h-8v-8a5 5 0 00-5-5H7a4 4 0 00-1 .13V8zm23 17H17v-2h12a1 1 0 110 2zM6 10a3 3 0 00-3 3v12a3 3 0 003 3h6a3 3 0 003-3V13a3 3 0 00-3-3H6zm3 15a1 1 0 110-2 1 1 0 010 2z">
+                                </path>
+                            </svg> For Organizations</a></button>
+                </div>
+
+
+                <div class="center-tab" role="tab"><button class="tab-button"><a href="#"><svg class="tab-icon"
+                                xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+                                <path
+                                    d="M14.07 3.57a3 3 0 013.86 0l9 7.57a3 3 0 011.07 2.3V26a2 2 0 01-2 2h-5.5a2 2 0 01-2-2v-7h-5v7a2 2 0 01-2 2H6a2 2 0 01-2-2V13.43a3 3 0 011.07-2.3l9-7.56zm2.57 1.53a1 1 0 00-1.28 0l-9 7.57a1 1 0 00-.36.76V26h5.5v-7c0-1.1.9-2 2-2h5a2 2 0 012 2v7H26V13.43a1 1 0 00-.36-.76l-9-7.57z">
+                                </path>
+                            </svg> For Home</a></button></div>
+
+                <div class="right-tab" role="tab"><button class="tab-button"><a href="#"><svg class="tab-icon"
+                                width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M18.386 4.68463C16.9263 3.77179 15.0737 3.77179 13.614 4.68463L2.51843 11.6234C2.2094 11.7935 2 12.1223 2 12.5V21C2 21.5523 2.44772 22 3 22C3.55228 22 4 21.5523 4 21V14.3065L13.614 20.3187C15.0737 21.2315 16.9263 21.2315 18.386 20.3187L29.5302 13.3495C29.8225 13.1668 30 12.8464 30 12.5017C30 12.157 29.8225 11.8366 29.5302 11.6538L18.386 4.68463ZM19.1813 21.5905L25 17.9517V23.5498C25 23.805 24.9024 24.0506 24.7271 24.2362C22.5406 26.5524 19.4385 27.9999 16 27.9999C12.5615 27.9999 9.45943 26.5524 7.27285 24.2362C7.09762 24.0506 7 23.805 7 23.5498V17.9517L12.8187 21.5905C14.7649 22.8076 17.2351 22.8076 19.1813 21.5905Z">
+                                </path>
+                            </svg> For Education</a></button>
+                </div>
+                </button>
+            </div>
+        </div>
+        <div class="tab-details-container">
+            <div class="tab-container">
+                <div class="tab-container-details">
+                    <h2 class="tab-container-heading">Unlock productivity, creativity, and
+                        <br>
+                        generative AI for your organization.
+                    </h2>
+                    <p class="tab-container-subheading">The Microsoft 365 Copilot app empowers your employees to do
+                        <br>
+                        their best work with Copilot in the apps they use daily.
+                    </p>
+                    <img class="tab-container-image" src="tab-img.webp" alt="">
+
+
+                    <div class="section-add-one">
+
+                        <div class="add-one-text">
+                            <svg class="add-one-icon" width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M16.5103 13.9997C18.4433 13.9997 20.0103 15.5667 20.0103 17.4997V36.5C20.0103 38.433 18.4433 40 16.5103 40H7.50146C5.56847 40 4.00146 38.433 4.00146 36.5V17.4997C4.00146 15.5667 5.56847 13.9997 7.50146 13.9997H16.5103ZM12.5059 32.9903H11.5059L11.3024 33.004C10.5702 33.1033 10.0059 33.7309 10.0059 34.4903C10.0059 35.2497 10.5702 35.8773 11.3024 35.9766L11.5059 35.9903H12.5059L12.7094 35.9766C13.4416 35.8773 14.0059 35.2497 14.0059 34.4903C14.0059 33.7309 13.4416 33.1033 12.7094 33.004L12.5059 32.9903ZM39.5002 8C41.8819 8 43.8315 9.85032 43.9898 12.1919L44.0002 12.5V29.5C44.0002 31.8817 42.1499 33.8313 39.8083 33.9896L39.5002 34H21.9996L22.0002 17C22.0002 14.349 19.9371 12.1799 17.329 12.0106L17.0002 12L12.0276 12.0009C12.2641 9.85764 14.0057 8.16785 16.1722 8.01177L16.5002 8H39.5002ZM30.5002 27H25.5002C24.6718 27 24.0002 27.6716 24.0002 28.5C24.0002 29.2594 24.5645 29.887 25.2967 29.9863L25.5002 30H30.5002C31.3286 30 32.0002 29.3284 32.0002 28.5C32.0002 27.7406 31.4359 27.113 30.7038 27.0137L30.5002 27Z"
+                                    fill="#464FEB"></path>
+                            </svg>
+
+                            <h3 class="add-one-heading">
+                                Quick access to your AI assistant for work
+                            </h3>
+                            <p class="add-one-para">
+                                Empower your organization with Microsoft 365 Copilot Chat that supercharges
+                                productivity,
+                                sparks creativity, and keeps your data protected with enterprise data protection.
+                            </p>
+                        </div>
+                        <div class="section-add1-img">
+                            <img class="add-one-img" src="add-one-img.webp" alt="">
+                        </div>
+                    </div>
+
+                    <div class="section-add-two">
+                        <div class="section-add2-img">
+                            <img class="add-two-img" src="add-two-img.png" alt="">
+                        </div>
+                        <div class="add-two-text">
+                            <svg class="add-two-icon" xmlns="http://www.w3.org/2000/svg" width="60" height="40"
+                                fill="currentColor" class="bi bi-plus-circle-fill" viewBox="0 0 16 16">
+                                <path
+                                    d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v3h-3a.5.5 0 0 0 0 1h3v3a.5.5 0 0 0 1 0v-3h3a.5.5 0 0 0 0-1h-3z" />
+                            </svg>
+                            <h3 class="add-two-heading">
+                                Create anywhere, anytime, with any app
+                            </h3>
+                            <p class="add-two-para">
+                                Anyone in your organization can quickly create documents, presentations, and
+                                worksheets
+                                within a single, unified app experience.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="section-add-three">
+                        <div class="add-three-text">
+                            <svg class="add-three-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                                <path
+                                    d="M128 512L512 512C547.3 512 576 483.3 576 448L576 208C576 172.7 547.3 144 512 144L362.7 144C355.8 144 349 141.8 343.5 137.6L305.1 108.8C294 100.5 280.5 96 266.7 96L128 96C92.7 96 64 124.7 64 160L64 448C64 483.3 92.7 512 128 512z" />
+                            </svg>
+                            <h3 class="add-three-heading">
+                                Your content
+                                <br>
+                                Your Microsoft 365
+                            </h3>
+                            <p class="add-three-para">
+                                Microsoft 365 empowers your organization to organize, and safely store files in
+                                OneDrive
+                                with intuitive and easy organizational tools.
+                            </p>
+                        </div>
+                        <div class="section-add3-img">
+                            <img class="add-three-img" src="add-three-img.png" alt="">
+                        </div>
+                    </div>
+
+                    <div class="section-add-four">
+                        <div class="section-add4-img">
+                            <img class="add-four-img" src="add-four-img.png" alt="">
+                        </div>
+                        <div class="add-four-text">
+                            <svg class="add-four-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                                <path
+                                    d="M32 400C32 479.5 96.5 544 176 544L480 544C550.7 544 608 486.7 608 416C608 364.4 577.5 319.9 533.5 299.7C540.2 286.6 544 271.7 544 256C544 203 501 160 448 160C430.3 160 413.8 164.8 399.6 173.1C375.5 127.3 327.4 96 272 96C192.5 96 128 160.5 128 240C128 248 128.7 255.9 129.9 263.5C73 282.7 32 336.6 32 400z" />
+                            </svg>
+                            <h3 class="add-four-heading">Work together, better</h3>
+                            <p class="add-four-para">Keep your business connected from anywhere with chat and cloud
+                                collaboration tools.</p>
+                        </div>
+                    </div>
+
+                    <div class="section-add-five">
+                        <div class="add-five-text">
+                            <svg class="add-five-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                                <path
+                                    d="M128 252.6C128 148.4 214 64 320 64C426 64 512 148.4 512 252.6C512 371.9 391.8 514.9 341.6 569.4C329.8 582.2 310.1 582.2 298.3 569.4C248.1 514.9 127.9 371.9 127.9 252.6zM320 320C355.3 320 384 291.3 384 256C384 220.7 355.3 192 320 192C284.7 192 256 220.7 256 256C256 291.3 284.7 320 320 320z" />
+                            </svg>
+                            <h3 class="add-five-heading">Pick up where you left off</h3>
+                            <p class="add-five-para">Microsoft 365 seamlessly tracks updates, tasks, and comments across
+                                all your files so you can pick up right where you left off.</p>
+                        </div>
+                        <div class="section-add5-img">
+                            <img class="add-five-img" src="add-five-img.png" alt="">
+                        </div>
+                    </div>
+
+                    <div class="copilot-more-app-container">
+                        <div class="more-app-text">
+                            <h3 class="more-app-heading">More apps in one place</h3>
+                            <p class="more-app-para">The Microsoft 365 Copilot app brings together your favorite
+                                <br> apps and Copilot in one intuitive platform.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="more-app-img-container">
+                        <img src="https://res.cdn.office.net/officehub/images/content/images/unauth-refresh/product-icons-316cfbf6de.webp"
+                            alt="" class="more-app-img">
+                    </div>
+
+                    <div class="copilot-tablist" role="tablist">
+                        <div class="copilot-tab" role="tab"><button class="copilot-tab-button"><a href="#"><svg
+                                        class="tab-icon" xmlns="http://www.w3.org/2000/svg" width="25" height="25"
+                                        viewBox="0 0 32 32">
+                                        <path
+                                            d="M6 8a3 3 0 013-3h16a3 3 0 013 3v10a3 3 0 01-3 3h-8v-8a5 5 0 00-5-5H7a4 4 0 00-1 .13V8zm23 17H17v-2h12a1 1 0 110 2zM6 10a3 3 0 00-3 3v12a3 3 0 003 3h6a3 3 0 003-3V13a3 3 0 00-3-3H6zm3 15a1 1 0 110-2 1 1 0 010 2z">
+                                        </path>
+                                    </svg> For Organizations</a></button>
+                        </div>
+                        <div class="copilot-tab" role="tab"><button class="copilot-tab-button"><a href="#"><svg
+                                        class="tab-icon" xmlns="http://www.w3.org/2000/svg" width="25" height="25"
+                                        viewBox="0 0 32 32">
+                                        <path
+                                            d="M14.07 3.57a3 3 0 013.86 0l9 7.57a3 3 0 011.07 2.3V26a2 2 0 01-2 2h-5.5a2 2 0 01-2-2v-7h-5v7a2 2 0 01-2 2H6a2 2 0 01-2-2V13.43a3 3 0 011.07-2.3l9-7.56zm2.57 1.53a1 1 0 00-1.28 0l-9 7.57a1 1 0 00-.36.76V26h5.5v-7c0-1.1.9-2 2-2h5a2 2 0 012 2v7H26V13.43a1 1 0 00-.36-.76l-9-7.57z">
+                                        </path>
+                                    </svg> For Home</a></button>
+                        </div>
+                        <div class="copilot-tab" role="tab"><button class="copilot-tab-button"><a href="#"><svg
+                                        class="tab-icon" width="25" height="25" viewBox="0 0 32 32"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M18.386 4.68463C16.9263 3.77179 15.0737 3.77179 13.614 4.68463L2.51843 11.6234C2.2094 11.7935 2 12.1223 2 12.5V21C2 21.5523 2.44772 22 3 22C3.55228 22 4 21.5523 4 21V14.3065L13.614 20.3187C15.0737 21.2315 16.9263 21.2315 18.386 20.3187L29.5302 13.3495C29.8225 13.1668 30 12.8464 30 12.5017C30 12.157 29.8225 11.8366 29.5302 11.6538L18.386 4.68463ZM19.1813 21.5905L25 17.9517V23.5498C25 23.805 24.9024 24.0506 24.7271 24.2362C22.5406 26.5524 19.4385 27.9999 16 27.9999C12.5615 27.9999 9.45943 26.5524 7.27285 24.2362C7.09762 24.0506 7 23.805 7 23.5498V17.9517L12.8187 21.5905C14.7649 22.8076 17.2351 22.8076 19.1813 21.5905Z">
+                                        </path>
+                                    </svg> For Education</a></button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Microsoft tabs End -->
+
+    <!-- Microsoft mobile apps start -->
+    <section class="section-mobile-apps">
+        <div class="mobile-apps-container">
+            <div class="mobile-apps-top">
+                <h2 class="mobile-apps-heading">Get the Microsoft 365 Copilot mobile app</h2>
+                <div class="apps-img-container">
+                    <img class="mobile-app-img" src="mobile_app_img.png" alt="">
+                </div>
+                <div class="qrcode-container">
+                    <img class="mobile-app-qrcode" src="mobile_app_qrcode.png" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="mobile-app-section-container">
+            <div class="mobile-app-text">
+                <div>
+                    [*] Copilot Chat in the Microsoft 365 Copilot app is available for Microsoft 365 Enterprise,
+                    Academic, SMB, Personal and Family subscribers with a work, education, or personal account. It is
+                    available in these supported languages:
+                </div>
+                <div>
+                    <a href="https://support.microsoft.com/en-us/office/supported-languages-for-microsoft-365-copilot-94518d61-644b-4118-9492-617eea4801d8"
+                        target="_blank">https://support.microsoft.com/en-us/office/supported-languages</a>
+                </div>
+                <div>
+                    [**] Microsoft 365 Personal or Family subscription required.
+                </div>
+                <div>
+                    [***] Copilot with enterprise data protection is available to all faculty and higher education
+                    students ages 18+ who are signed in with their school account, including users of our free offers.
+                </div>
+            </div>
+        </div>
+        <div class="section-social-meadia">
+            <div class="social-media-icon-container">
+                <h2 id="social-media-heading">Follow Microsoft 365</h2>
+                <a href="https://www.linkedin.com/company/3509299"><svg class="social-icon" id="linkedin-icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path
+                            d="M196.3 512L103.4 512L103.4 212.9L196.3 212.9L196.3 512zM149.8 172.1C120.1 172.1 96 147.5 96 117.8C96 103.5 101.7 89.9 111.8 79.8C121.9 69.7 135.6 64 149.8 64C164 64 177.7 69.7 187.8 79.8C197.9 89.9 203.6 103.6 203.6 117.8C203.6 147.5 179.5 172.1 149.8 172.1zM543.9 512L451.2 512L451.2 366.4C451.2 331.7 450.5 287.2 402.9 287.2C354.6 287.2 347.2 324.9 347.2 363.9L347.2 512L254.4 512L254.4 212.9L343.5 212.9L343.5 253.7L344.8 253.7C357.2 230.2 387.5 205.4 432.7 205.4C526.7 205.4 544 267.3 544 347.7L544 512L543.9 512z" />
+                    </svg></a>
+                <a href="https://www.facebook.com/Microsoft365/"><svg class="social-icon" id="facebook-icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path
+                            d="M240 363.3L240 576L356 576L356 363.3L442.5 363.3L460.5 265.5L356 265.5L356 230.9C356 179.2 376.3 159.4 428.7 159.4C445 159.4 458.1 159.8 465.7 160.6L465.7 71.9C451.4 68 416.4 64 396.2 64C289.3 64 240 114.5 240 223.4L240 265.5L174 265.5L174 363.3L240 363.3z" />
+                    </svg></a>
+                <a href="https://x.com/Microsoft365"><svg class="social-icon" id="twitter-icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path
+                            d="M504.6 148.5C515.9 134.9 514.1 114.7 500.5 103.4C486.9 92.1 466.7 93.9 455.4 107.5L320 270L184.6 107.5C173.3 93.9 153.1 92.1 139.5 103.4C125.9 114.7 124.1 134.9 135.4 148.5L278.3 320L135.4 491.5C124.1 505.1 125.9 525.3 139.5 536.6C153.1 547.9 173.3 546.1 184.6 532.5L320 370L455.4 532.5C466.7 546.1 486.9 547.9 500.5 536.6C514.1 525.3 515.9 505.1 504.6 491.5L361.7 320L504.6 148.5z" />
+                    </svg></a>
+                <a href="https://www.instagram.com/microsoft365"><svg class="social-icon" id="instagram-icon"
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                        <path
+                            d="M320.3 205C256.8 204.8 205.2 256.2 205 319.7C204.8 383.2 256.2 434.8 319.7 435C383.2 435.2 434.8 383.8 435 320.3C435.2 256.8 383.8 205.2 320.3 205zM319.7 245.4C360.9 245.2 394.4 278.5 394.6 319.7C394.8 360.9 361.5 394.4 320.3 394.6C279.1 394.8 245.6 361.5 245.4 320.3C245.2 279.1 278.5 245.6 319.7 245.4zM413.1 200.3C413.1 185.5 425.1 173.5 439.9 173.5C454.7 173.5 466.7 185.5 466.7 200.3C466.7 215.1 454.7 227.1 439.9 227.1C425.1 227.1 413.1 215.1 413.1 200.3zM542.8 227.5C541.1 191.6 532.9 159.8 506.6 133.6C480.4 107.4 448.6 99.2 412.7 97.4C375.7 95.3 264.8 95.3 227.8 97.4C192 99.1 160.2 107.3 133.9 133.5C107.6 159.7 99.5 191.5 97.7 227.4C95.6 264.4 95.6 375.3 97.7 412.3C99.4 448.2 107.6 480 133.9 506.2C160.2 532.4 191.9 540.6 227.8 542.4C264.8 544.5 375.7 544.5 412.7 542.4C448.6 540.7 480.4 532.5 506.6 506.2C532.8 480 541 448.2 542.8 412.3C544.9 375.3 544.9 264.5 542.8 227.5zM495 452C487.2 471.6 472.1 486.7 452.4 494.6C422.9 506.3 352.9 503.6 320.3 503.6C287.7 503.6 217.6 506.2 188.2 494.6C168.6 486.8 153.5 471.7 145.6 452C133.9 422.5 136.6 352.5 136.6 319.9C136.6 287.3 134 217.2 145.6 187.8C153.4 168.2 168.5 153.1 188.2 145.2C217.7 133.5 287.7 136.2 320.3 136.2C352.9 136.2 423 133.6 452.4 145.2C472 153 487.1 168.1 495 187.8C506.7 217.3 504 287.3 504 319.9C504 352.5 506.7 422.6 495 452z" />
+                    </svg></a>
+            </div>
+        </div>
+    </section>
+    <!-- Microsoft mobile apps End -->
+
+    <!-- Microsoft footer start -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-main-section">
+
+                <div class="whats-new-list">
+                    <ul class="whats-new-ul">
+                        <p>What's new</p>
+                        <li><a href="https://www.microsoft.com/en-in/surface/devices/surface-pro">Surface Pro</a>
+                        </li>
+                        <li><a href="https://www.microsoft.com/en-in/surface/devices/surface-laptop">Surface
+                                Laptop</a>
+                        </li>
+                        <li><a href="https://www.microsoft.com/en-us/d/Surface-Laptop-Studio-2/8rqr54krf1dz">Surface
+                                Laptop Studio 2</a></li>
+                        <li><a
+                                href="https://www.microsoft.com/en-us/microsoft-copilot/organizations?icid=DSM_Footer_CopilotOrganizations">Copilot
+                                for organization</a></li>
+                        <li><a
+                                href="https://www.microsoft.com/en-us/microsoft-copilot/for-individuals?icid=DSM_Footer_CopilotPersonal&form=MA13YT">Copilot
+                                for personal use</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/windows/ai-features?r=1">All in Windows</a>
+                        </li>
+                        <li><a href="https://www.microsoft.com/en-us/microsoft-products-and-apps">Explore Microsoft
+                                products</a></li>
+                        <li><a href="https://www.microsoft.com/en-in/windows/apps-for-windows">Windows 11 apps</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="whats-new-list">
+                    <ul class="whats-new-ul">
+                        <p>Microsoft Store</p>
+                        <li><a
+                                href="https://account.microsoft.com/account?refd=www.office.com&ru=https%3A%2F%2Faccount.microsoft.com%2F%3Frefd%3Dwww.office.com&destrt=home.landing&pageName=Account">Account
+                                profile</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/download">Download Center</a></li>
+                        <li><a
+                                href="https://support.microsoft.com/en-us/microsoft-store-and-billing?ocid=MS_Footer_StoreSupport">Microsoft
+                                Store support</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/store/b/returns">Returns</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/store/b/order-tracking">Order tracking</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/store/b/certified-refurbished-products">Certified
+                                Refurbished</a></li>
+                        <li><a
+                                href="https://www.microsoft.com/en-us/store/b/why-microsoft-store?icid=footer_why-msft-store_7102020">Microsoft
+                                Store Promise</a></li>
+                        <li><a
+                                href="https://www.microsoft.com/en-us/store/b/payment-financing-options?icid=footer_financing_vcc">Flexible
+                                Payments</a></li>
+                    </ul>
+                </div>
+                <div class="whats-new-list">
+                    <ul class="whats-new-ul">
+                        <p>Education</p>
+                        <li><a href="https://www.microsoft.com/en-us/education">Microsoft in education</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/education/devices/overview">Devices for
+                                education</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/education/products/teams">Microsoft Teams for
+                                Education</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/education/products/microsoft-365">Microsoft 365
+                                Education</a></li>
+                        <li><a href="https://www.microsoft.com/en-in/education/how-to-buy">How to buy for your
+                                school</a></li>
+                        <li><a href="https://learn.microsoft.com/en-us/training/educator-center/?source=mec">Educator
+                                training and development</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/store/b/education">Deals for students and
+                                parents</a></li>
+                        <li class="ai-education-list"><a
+                                href="https://www.microsoft.com/en-us/education/ai-in-education">AI for
+                                education</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="whats-new-list bussiness-list">
+                    <ul class="whats-new-ul">
+                        <p>Business</p>
+                        <li><a href="https://www.microsoft.com/en-us/microsoft-cloud">Microsoft Cloud</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/security">Microsoft Security</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/dynamics-365">Dynamics 365</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/microsoft-365/business">Microsoft 365</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/power-platform">Microsoft Power Platform</a>
+                        </li>
+                        <li><a href="https://www.microsoft.com/en-us/microsoft-teams/group-chat-software">Microsoft
+                                Teams</a></li>
+                        <li><a
+                                href="https://www.microsoft.com/en-us/microsoft-365-copilot?icid=DSM_Footer_Microsoft365Copilot">Microsoft
+                                365 Copilot</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/store/b/business?icid=CNavBusinessStore">Small
+                                Business</a></li>
+                    </ul>
+                </div>
+                <div class="whats-new-list">
+                    <ul class="whats-new-ul">
+                        <p>Developer & IT</p>
+                        <li><a href="https://azure.microsoft.com/en-us/">Azure</a></li>
+                        <li><a href="https://developer.microsoft.com/en-us/">Microsoft Developer</a></li>
+                        <li><a href="https://learn.microsoft.com/">Microsoft Learn</a></li>
+                        <li><a
+                                href="https://www.microsoft.com/software-development-companies/offers-benefits/isv-success?icid=DSM_Footer_SupportAIMarketplace&ocid=cmm3atxvn98">Support
+                                for AI marketplace apps</a></li>
+                        <li><a href="https://techcommunity.microsoft.com/">Microsoft Tech Community</a></li>
+                        <li><a href="https://marketplace.microsoft.com/?icid=DSM_Footer_Marketplace&ocid=cmm3atxvn98">Microsoft
+                                Marketplace</a></li>
+                        <li><a
+                                href="https://www.microsoft.com/software-development-companies/offers-benefits/marketplace-rewards?icid=DSM_Footer_MarketplaceRewards&ocid=cmm3atxvn98">Marketplace
+                                Rewards</a></li>
+                        <li><a href="https://visualstudio.microsoft.com/">Visual Studio</a></li>
+                    </ul>
+                </div>
+                <div class="whats-new-list">
+                    <ul class="whats-new-ul">
+                        <p>Company</p>
+                        <li><a href="https://careers.microsoft.com/">Careers</a></li>
+                        <li><a href="https://www.microsoft.com/about">About Microsoft</a></li>
+                        <li><a href="https://news.microsoft.com/">Company news</a></li>
+                        <li><a href="https://privacy.microsoft.com/en-us">Privacy at Microsoft</a></li>
+                        <li><a href="https://www.microsoft.com/investor/default.aspx">Investors</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/diversity/">Diversity and inclusion</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/accessibility">Accessibility</a></li>
+                        <li><a href="https://www.microsoft.com/en-us/sustainability/">Sustainability</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+        <div class="footer-bottom-container">
+            <div class="footer-bottom-details">
+                <svg class="earth-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                    <path
+                        d="M119.7 263.7L150.6 294.6C156.6 300.6 164.7 304 173.2 304L194.7 304C203.2 304 211.3 307.4 217.3 313.4L246.6 342.7C252.6 348.7 256 356.8 256 365.3L256 402.8C256 411.3 259.4 419.4 265.4 425.4L278.7 438.7C284.7 444.7 288.1 452.8 288.1 461.3L288.1 480C288.1 497.7 302.4 512 320.1 512C337.8 512 352.1 497.7 352.1 480L352.1 477.3C352.1 468.8 355.5 460.7 361.5 454.7L406.8 409.4C412.8 403.4 416.2 395.3 416.2 386.8L416.2 352.1C416.2 334.4 401.9 320.1 384.2 320.1L301.5 320.1C293 320.1 284.9 316.7 278.9 310.7L262.9 294.7C258.7 290.5 256.3 284.7 256.3 278.7C256.3 266.2 266.4 256.1 278.9 256.1L313.6 256.1C326.1 256.1 336.2 246 336.2 233.5C336.2 227.5 333.8 221.7 329.6 217.5L309.9 197.8C306 194 304 189.1 304 184C304 178.9 306 174 309.7 170.3L327 153C332.8 147.2 336.1 139.3 336.1 131.1C336.1 123.9 333.7 117.4 329.7 112.2C326.5 112.1 323.3 112 320.1 112C224.7 112 144.4 176.2 119.8 263.7zM528 320C528 285.4 519.6 252.8 504.6 224.2C498.2 225.1 491.9 228.1 486.7 233.3L473.3 246.7C467.3 252.7 463.9 260.8 463.9 269.3L463.9 304C463.9 321.7 478.2 336 495.9 336L520 336C522.5 336 525 335.7 527.3 335.2C527.7 330.2 527.8 325.1 527.8 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
+                </svg><a class="earth-text"
+                    href="https://store.office.com/worldwide.aspx?rs=en-us&returnURL=https%3a%2f%2fwww.office.com%2f&cmapid=2">English
+                    (United States)</a>
+                <svg class="icon-privacy" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 14"
+                    xml:space="preserve" height="16" width="43">
+                    <path d="M7.4 12.8h6.8l3.1-11.6H7.4C4.2 1.2 1.6 3.8 1.6 7s2.6 5.8 5.8 5.8z"
+                        style="fill-rule:evenodd;clip-rule:evenodd;fill:#fff"></path>
+                    <path
+                        d="M22.6 0H7.4c-3.9 0-7 3.1-7 7s3.1 7 7 7h15.2c3.9 0 7-3.1 7-7s-3.2-7-7-7zm-21 7c0-3.2 2.6-5.8 5.8-5.8h9.9l-3.1 11.6H7.4c-3.2 0-5.8-2.6-5.8-5.8z"
+                        style="fill-rule:evenodd;clip-rule:evenodd;fill:#06f"></path>
+                    <path
+                        d="M24.6 4c.2.2.2.6 0 .8L22.5 7l2.2 2.2c.2.2.2.6 0 .8-.2.2-.6.2-.8 0l-2.2-2.2-2.2 2.2c-.2.2-.6.2-.8 0-.2-.2-.2-.6 0-.8L20.8 7l-2.2-2.2c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0l2.2 2.2L23.8 4c.2-.2.6-.2.8 0z"
+                        style="fill:#fff"></path>
+                    <path
+                        d="M12.7 4.1c.2.2.3.6.1.8L8.6 9.8c-.1.1-.2.2-.3.2-.2.1-.5.1-.7-.1L5.4 7.7c-.2-.2-.2-.6 0-.8.2-.2.6-.2.8 0L8 8.6l3.8-4.5c.2-.2.6-.2.9 0z"
+                        style="fill:#06f"></path>
+                </svg><a class="tick-text" href="https://aka.ms/yourcaliforniaprivacychoices">Your Privacy Choices</a>
+                <a id="consumer-text" href="https://go.microsoft.com/fwlink/?linkid=2259814">Consumer Health Privacy</a>
+                <div class="footer-bottom-right">
+                    <ul class="bottom-right-ul">
+                        <li><a href="https://www.microsoft.com/en-us/sitemap1.aspx">Sitemap</a></li>
+                        <li class="bottom-right-list"><a href="https://support.microsoft.com/contactus">Contact
+                                Microsoft</a></li>
+                        <li class="bottom-right-list"><a
+                                href="https://go.microsoft.com/fwlink/?LinkId=521839">Privacy</a></li>
+                        <li class="bottom-right-list"><a href="https://go.microsoft.com/fwlink/?LinkID=206977">Terms of
+                                use</a></li>
+                        <li><a href="https://go.microsoft.com/fwlink/?linkid=2196228">Trademarks</a></li>
+                        <li class="bottom-right-list"><a href="https://go.microsoft.com/fwlink/?linkid=2196227">Safety &
+                                eco</a></li>
+                        <li class="bottom-right-list"><a
+                                href="https://www.microsoft.com/en-us/legal/compliance/recycling">Recycling</a></li>
+                        <li class="bottom-right-list"><a href="https://choice.microsoft.com/">About our ads</a></li>
+                        <li>© Microsoft 2025</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Microsoft footer End -->
+
+    <div class="last-section">
+        <div class="last-section-para">
+
+            <p>This site runs Microsoft Clarity for behavioral insights. By using this site, you consent to the
+                collection and use of your data, such as how you interact with this website, by Microsoft for product
+                improvements. Learn more <a href="https://clarity.microsoft.com/">here</a> and out our
+                <a href="https://privacy.microsoft.com/privacystatement">Privacy Statement</a>
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>
